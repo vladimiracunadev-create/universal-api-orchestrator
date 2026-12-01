@@ -2,6 +2,12 @@
 
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y el versionado es [SemVer](https://semver.org/lang/es/).
 
+## Sin publicar
+
+### Cambiado
+
+- Acciones fijadas a SHA actualizadas: `github/codeql-action` (`init` y `analyze`) 4.39.3 → 4.39.4 y `DavidAnson/markdownlint-cli2-action` 25.0.0 → 25.1.0. `init` y `analyze` se actualizan juntos porque CodeQL exige la misma versión en todos sus pasos; Dependabot los agrupa desde ahora.
+
 ## 0.3.0 — 2026-11-12
 
 Versión de operación y robustez. No añade proveedores: siguen siendo 13 servicios y 69 operaciones. Todos los cambios del contrato HTTP son **aditivos**; las rutas de v0.2 responden igual. Consulte [migración](docs/MIGRATION_0_2_TO_0_3.md).
