@@ -4,9 +4,9 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y e
 
 ## Sin publicar
 
-### Cambiado
+### Dependencias de CI
 
-- Acciones fijadas a SHA actualizadas: `github/codeql-action` (`init` y `analyze`) 4.39.3 → 4.39.4 y `DavidAnson/markdownlint-cli2-action` 25.0.0 → 25.1.0. `init` y `analyze` se actualizan juntos porque CodeQL exige la misma versión en todos sus pasos; Dependabot los agrupa desde ahora.
+- Acciones fijadas a SHA actualizadas: `github/codeql-action` (`init` y `analyze`) 4.39.3 → 4.39.5 y `DavidAnson/markdownlint-cli2-action` 25.0.0 → 25.1.0. `init` y `analyze` se actualizan juntos porque CodeQL exige la misma versión en todos sus pasos; Dependabot los agrupa desde ahora.
 
 ## 0.3.0 — 2026-11-12
 
